@@ -5,5 +5,5 @@
 | Anderson Sousa  | Documeto de visão   |[caang.2022119minf03@aluno.ifpi.edu.br](mailto:caang.2022119minf03@aluno.ifpi.edu.br)  ||
 | Rayssa  | Documeto de visão   |[caang.2022119minf34@aluno.ifpi.edu.br](mailto:caang.2022119minf34@aluno.ifpi.edu.br)  ||
 | lilian  | Documeto de visão   |[caang.2022119minf25@aluno.ifpi.edu.br](mailto:caang.2022119minf25@aluno.ifpi.edu.br)  ||
-| Rita de Cassia  | Documeto de visão   |[caang.2022119minf35@aluno.ifpi.edu.br](mailto:caang.2022119minf35@aluno.ifpi.edu.br)  ||
+| Rita de Cassia  | Documeto de visão   |[caang.2022119minf35@aluno.ifpi.edu.br](mailto:caang.2022119minf35@aluno.ifpi.edu.br)  |RitaCassia303|
 | Mariele Gonçala | Documeto de visão   |[caang.2022119minf30@aluno.ifpi.edu.br](mailto:caang.2022119minf30@aluno.ifpi.edu.br)  ||
