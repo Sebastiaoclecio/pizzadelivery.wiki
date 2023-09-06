@@ -12,25 +12,14 @@ Os principais objetivos do sistema de delivery incluem:
 O sistema de delivery incluirá as seguintes funcionalidades principais:
 Para Clientes:
 ●	Registro e login de clientes.
-●	Navegação e pesquisa de restaurantes e cardápios.
-●	Adição de itens ao carrinho de compras.
-●	Processo de check-out com opções de pagamento online.
-●	Rastreamento em tempo real do status do pedido e da entrega.
-●	Classificação e feedback sobre restaurantes e entregadores.
-●	Histórico de pedidos.
+●	
 ### Para Restaurantes:
 ●	Registro e login de restaurantes.
 ●	Gerenciamento de cardápios, incluindo adição, edição e exclusão de itens.
-●	Recebimento e processamento de pedidos em tempo real.
-●	Confirmação e preparação de pedidos.
-●	Comunicação com entregadores.
-●	Relatórios de desempenho e vendas.
+●	
 ### Para Entregadores:
 ●	Registro e login de entregadores.
-●	Aceitação ou recusa de pedidos.
-●	Rastreamento de pedidos e navegação para o local de entrega.
-●	Confirmação de entrega.
-●	Histórico de entregas.
+●	
 ## Requisitos Técnicos
 ●	O sistema será desenvolvido usando [tecnologias específicas], como [exemplo: Ruby on Rails, MySQL].
 ●	Deve ser compatível com dispositivos móveis, tablets e computadores.
