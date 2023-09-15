@@ -1,8 +1,8 @@
 #Olá seja Bem Vindo!
 
-## 1.Sistema Pizzaria Delicia
+## Sistema Pizzaria Delicia
 O "Sistema Pizzaria Delicia" é um componente essencial do nosso projeto de sistema de delivery, projetado para atender às necessidades específicas de uma pizzaria. Esta seção detalha as principais funcionalidades e características deste sistema.
-## 2.Funcionalidades:
+## Funcionalidades:
 ### Cadastro de Usuário:
 Permite que os clientes criem uma conta com informações pessoais e de contato, tornando o processo de pedidos mais conveniente.
 Oferece a opção de cadastro rápido usando redes sociais ou e-mail para agilizar o registro.
