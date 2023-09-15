@@ -1,4 +1,4 @@
-Welcome to the pizzadelivery wiki!
+
 
 # Projeto - Aplicação Web para Pizzaria 
 
