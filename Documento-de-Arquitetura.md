@@ -12,7 +12,7 @@ Escopo: Este documento tem como finalidade registrar as visões de casos de uso 
 |----------|-----------------------------------------------------------------------------------------------------------------|
 | Cliente  | O cliente poderá consultar o cardápio, fazer o seu pedido. |
 | Atendente | O atendente poderá gerenciar os pedidos, alterar o status do pedido e receber notificações sobre novos pedidos.  |
-| Dono     | O dono poderá acessar os relatórios dos pedidos.   |
+| Dono     | O dono poderá acessar os relatórios dos pedidos.|
 
 ### 2.2 Descrições de casos de uso
 
