@@ -1,4 +1,4 @@
-# Equipe
+# - Equipe
 | Nome  | Responsabilidade | E-mail | Github |
 | ------------- | ------------- | ------------- | ------------- |
 | Sebastiao Clecio  | Documeto de visão   |[caang.2022119minf38@aluno.ifpi.edu.br](mailto:caang.2022119minf38@aluno.ifpi.edu.br)|Sebastiaoclecio|
