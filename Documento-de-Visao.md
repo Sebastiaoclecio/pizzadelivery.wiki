@@ -14,37 +14,63 @@ Os principais objetivos do sistema de delivery incluem:
 
 • Fornecer um sistema de classificação e feedback para clientes e restaurantes.
 
-## 3. Funcionalidades Principais
-O sistema de delivery incluirá as seguintes funcionalidades principais:
-Para Clientes:
+## 3.Principais Funcionalidades do Sistema de Delivery:
 
-• Registro e login de clientes.
+### Para Clientes:
 
-### Para Restaurantes:
+• Registro e Login de Clientes: Permitir que os clientes criem contas com informações pessoais e de contato, além de efetuar login para acessar o sistema.
 
-• Registro e login de restaurantes.
+• Visualização de Cardápios: Os clientes devem poder visualizar o cardápio completo, incluindo descrições, imagens e preços dos itens disponíveis.
 
-• Gerenciamento de cardápios, incluindo adição, edição e exclusão de itens.
+• Adicionar e Remover Itens: Oferecer a funcionalidade de adicionar e remover itens do carrinho de compras. Mostrar o subtotal e permitir que os clientes atualizem as quantidades.
+
+• Pagamento Online: Integrar sistemas de pagamento online seguros para que os clientes possam pagar seus pedidos com cartões de crédito, débito ou outros métodos de pagamento eletrônico.
+
+• Rastreamento de Pedidos: Permitir que os clientes rastreiem o status de seus pedidos em tempo real e receber notificações por push ou e-mail quando houver atualizações.
+
+• Avaliação e Comentários: Permitir que os clientes avaliem e comentem sobre os produtos e serviços. Exibir classificações e comentários para ajudar outros clientes a fazer escolhas informadas.
+
+• Histórico de Pedidos: Manter um histórico de pedidos para cada cliente, para referência futura.
+
+• Ofertas e Promoções: Exibir ofertas especiais, promoções e cupons para atrair mais pedidos.
+
+• Sistema de Localização: Integrar mapas para que os clientes possam inserir seu endereço de entrega e calcular a taxa de entrega com base na distância.
+
+• Suporte ao Cliente: Oferecer suporte via WhatsApp e fornecer uma seção de Perguntas Frequentes (FAQ) para responder às dúvidas mais comuns dos clientes.
+
+• Opção de Retirada no Local: Permitir que os clientes escolham retirar os pedidos pessoalmente, se preferirem.
 
 ### Para Entregadores:
 
-• Registro e login de entregadores.
+• Registro e Login de Entregadores: Permitir que os entregadores criem contas e façam login para acessar o sistema.
 
-## Requisitos Técnicos
+• Rastreamento de Pedidos: Oferecer uma interface para que os entregadores possam visualizar e rastrear os pedidos atribuídos a eles em tempo real.
 
-• O sistema será desenvolvido usando [tecnologias específicas], como [exemplo: Ruby on Rails, MySQL].
+### Para Restaurantes:
 
-• Deve ser compatível com dispositivos móveis, tablets e computadores.
+• Registro e Login de Restaurantes: Permitir que os restaurantes criem contas e façam login para acessar o sistema.
 
-• Deve ter integração com serviços de pagamento online seguros.
+• Gerenciamento de Cardápios: Fornecer ferramentas para que os restaurantes possam gerenciar seus cardápios, incluindo adição, edição e exclusão de itens.
 
-• Deve incluir recursos de segurança robustos para proteger dados de clientes e transações.
+### Requisitos Técnicos
 
-## 5. Cronograma
+• Tecnologias Específicas: O sistema será desenvolvido usando tecnologias específicas, como --------.
+
+• Compatibilidade de Dispositivos: O sistema será compatível com dispositivos móveis, tablets e computadores, garantindo uma experiência de usuário consistente.
+
+• Integração com Pagamentos Online: Será integrado com sistemas de pagamento online seguros para facilitar transações seguras com cartões de crédito, débito ou outros métodos eletrônicos.
+
+• Segurança de Dados: O sistema incluirá recursos de segurança robustos para proteger os dados dos clientes e garantir a segurança das transações.
+
+• Administração do Sistema: Um painel de administração será fornecido para gerenciar pedidos, atualizar o cardápio, gerenciar avaliações e monitorar o desempenho do sistema.
+
+• Integração de Redes Sociais: Será possível compartilhar pedidos e avaliações nas redes sociais para aumentar a visibilidade e o alcance do sistema.
+
+## 4. Cronograma
 O desenvolvimento do sistema de delivery será dividido em fases com datas estimadas de conclusão para cada fase. Um cronograma detalhado será desenvolvido durante a fase de planejamento.
-## 6. Orçamento
+## 5. Orçamento
 Um orçamento detalhado será elaborado com base nos recursos e no escopo do projeto.
-## 7. Equipe de Projeto
+## 6. Equipe de Projeto
 
 • Gerente de Projeto: [Nome]
 
@@ -53,9 +79,9 @@ Um orçamento detalhado será elaborado com base nos recursos e no escopo do pro
 • Designer de UI/UX: [Nome]
 
 • Testadores: [Lista de testadores e funções]
-## 8. Riscos
+## 7. Riscos
 Identificar possíveis riscos que podem afetar o projeto e desenvolver estratégias de mitigação para cada um.
-## 9. Aprovação
+## 8. Aprovação
 Este escopo do projeto será revisado e aprovado pelos principais interessados antes do início do desenvolvimento.
 .
 
