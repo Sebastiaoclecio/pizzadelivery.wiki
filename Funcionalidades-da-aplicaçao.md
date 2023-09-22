@@ -1,3 +1,7 @@
+## 1. Sobre as funcionalidades
+Este é o projeto de um aplicativo de entrega de comida com uma variedade de funcionalidades essenciais para oferecer uma excelente experiência aos usuários. O aplicativo permite que os clientes naveguem pelo cardápio, façam pedidos, paguem online e rastreiem seus pedidos em tempo real. Além disso, oferecemos recursos de avaliação e comentários, promoções especiais e suporte ao cliente via Whatsapp. Dê uma olhada nas funcionalidades detalhadas abaixo para saber mais!
+
+
 | **Funcionalidades**                         |
 | ------------------------------------------ |
 | **• Gestão de Usuário:**                     |
