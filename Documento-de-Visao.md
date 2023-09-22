@@ -43,7 +43,7 @@ Para Clientes:
 ## 5. Cronograma
 O desenvolvimento do sistema de delivery será dividido em fases com datas estimadas de conclusão para cada fase. Um cronograma detalhado será desenvolvido durante a fase de planejamento.
 ## 6. Orçamento
-### Um orçamento detalhado será elaborado com base nos recursos e no escopo do projeto.
+Um orçamento detalhado será elaborado com base nos recursos e no escopo do projeto.
 ## 7. Equipe de Projeto
 
 • Gerente de Projeto: [Nome]
