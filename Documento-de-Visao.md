@@ -16,7 +16,7 @@ Os principais objetivos do sistema de delivery incluem:
 
 ## 3.Principais Funcionalidades do Sistema de Delivery:
 
-### -Para Clientes:
+### - Para Clientes:
 
 • Registro e Login de Clientes: Permitir que os clientes criem contas com informações pessoais e de contato, além de efetuar login para acessar o sistema.
 
@@ -40,13 +40,13 @@ Os principais objetivos do sistema de delivery incluem:
 
 • Opção de Retirada no Local: Permitir que os clientes escolham retirar os pedidos pessoalmente, se preferirem.
 
-### -Para Entregadores:
+### - Para Entregadores:
 
 • Registro e Login de Entregadores: Permitir que os entregadores criem contas e façam login para acessar o sistema.
 
 • Rastreamento de Pedidos: Oferecer uma interface para que os entregadores possam visualizar e rastrear os pedidos atribuídos a eles em tempo real.
 
-### -Para Restaurantes:
+### - Para Restaurantes:
 
 • Registro e Login de Restaurantes: Permitir que os restaurantes criem contas e façam login para acessar o sistema.
 
