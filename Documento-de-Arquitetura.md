@@ -6,7 +6,7 @@ Este documento tem como objetivo apresentar uma análise da situação atual da 
 ### 1.2 Escopo:
 Este documento tem como finalidade registrar as visões de casos de uso e a lógica do projeto da Pizzaria Delícia, proporcionando uma visão clara das funcionalidades e interações que serão desenvolvidas na aplicação web.
 
-### 2. Atores de Casos de Uso**
+### 2. Atores de Casos de Uso
 
 - Cliente: O cliente poderá consultar o cardápio e fazer o seu pedido.
 - Atendente: O atendente poderá gerenciar os pedidos, alterar o status do pedido e receber notificações sobre novos pedidos.
