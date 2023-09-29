@@ -12,7 +12,7 @@ O escopo do projeto inclui o desenvolvimento de uma aplicação web que permitir
 
 •Proprietários da Pizzaria: Interessados em melhorar a eficiência do serviço de delivery e aumentar a satisfação dos clientes.
 
-•Clientes: Pessoas que desejam fazer pedidos de pizzas com facilidade e comodidade.
+•Clientes: Pessoas que desejam fazer pedidos de pizzas com facilidade.
 
 ## 4.Principais Necessidades da Parte Interessada:
 
@@ -23,6 +23,18 @@ O escopo do projeto inclui o desenvolvimento de uma aplicação web que permitir
 • Permitir aos clientes adicionar o local de entrega de forma simples e conveniente.
 
 • Permitir que os clientes tenham acesso a ofertas e promoções.
+
+• Permitir que os clientes façam pedidos online.
+
+• Oferecer a visualização do seu perfil de usuário permitindo que o cliente altere seus dados.
+
+• Oferecer diversas formas de pagamento.
+
+• Permitir que os clientes fiquem por dentro das promoções.
+
+• Oferecer ao cliente ao usuário a opção de ver o seu histórico de pedidos.
+
+• Oferecer ao cliente a opção de retirada no local. 
 
 ## 5. Visão Geral do Produto:
 A aplicação web permitirá aos clientes navegar pelo cardápio da pizzaria,adicionar itens ao carrinho, realizar pedidos e adicionar o local de entrega, conferir seu historico de pedidos  e ficar por dentro das ofertas e promoções.
