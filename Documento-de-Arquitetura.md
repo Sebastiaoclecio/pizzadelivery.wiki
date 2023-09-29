@@ -23,7 +23,7 @@ UC04 - Gerenciar Pedidos: O atendente poderá gerenciar os pedidos recebidos.
 UC05 - Receber Notificações: O atendente receberá notificações sobre novos pedidos realizados pelos clientes.
 ## 3.Visão Logica
 
-[diagrama.pdf](https://github.com/Sebastiaoclecio/pizzadelivery/files/12754780/diagrama.pdf)
+![Delivery drawio](https://github.com/Sebastiaoclecio/pizzadelivery/assets/131199431/ecbc2a99-a071-438e-bc79-1ffeeed8b6ae)
 
 ### 4. Finalidade:
 Este documento tem como objetivo apresentar uma análise da situação atual da Pizzaria Delícia em relação ao gerenciamento de pedidos. A Pizzaria Delícia tem enfrentado desafios na gestão eficiente dos pedidos recebidos, levando a atrasos nas entregas e insatisfação dos clientes. Nesse sentido, este documento pretende explorar soluções possíveis para melhorar o gerenciamento de pedidos, com o objetivo de aprimorar a qualidade do serviço prestado pela pizzaria e aumentar a satisfação dos clientes.
