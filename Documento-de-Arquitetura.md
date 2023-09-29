@@ -17,9 +17,13 @@ Este documento tem como finalidade registrar as visões de casos de uso e a lóg
 Casos de Uso           
 Descrição
 UC01 - Consultar Cardápio: O cliente poderá visualizar o cardápio com os itens disponíveis para compra.
+
 UC02 - Fazer Pedido: O cliente poderá selecionar os itens do cardápio e fazer seu pedido.
+
 UC03 - Local de entrega: O cliente poderá adicionar o local onde deseja receber o seu pedido.
+
 UC04 - Gerenciar Pedidos: O atendente poderá gerenciar os pedidos recebidos.
+
 UC05 - Receber Notificações: O atendente receberá notificações sobre novos pedidos realizados pelos clientes.
 ## 3.Visão dos casos de Uso
 ![Diagramade casos deuso](https://github.com/Sebastiaoclecio/pizzadelivery/assets/131199431/815a6893-f2c6-45f0-974d-9a6cee50280c)
