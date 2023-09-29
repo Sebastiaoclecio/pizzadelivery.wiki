@@ -3,9 +3,9 @@
 # Projeto - Aplicação Web para Pizzaria 
 
 ## 1. Propósito:
-Este projeto tem como objetivo desenvolver uma aplicação web para melhorar o processo de pedidos e entregas da Pizzaria Delícia .
+Este projeto tem como objetivo desenvolver uma aplicação web para melhorar o processo de pedidos e entregas da Pizzaria Delícia.
 ## 2. Escopo:
-O escopo do projeto inclui o desenvolvimento de uma aplicação web que permitirá aos clientes visualizar o cardápio da pizzaria, fazer pedidos online,ver os dados do seu perfil, realizar o pagamento, ficar por dentro das promoções,ter acesso ao seu historico de pedidos e a opção de retirada no local. 
+O escopo do projeto inclui o desenvolvimento de uma aplicação web que permitirá aos clientes visualizar o cardápio da pizzaria, fazer pedidos online,ver os dados do seu perfil, realizar o pagamento, ficar por dentro das promoções,ter acesso ao seu histórico de pedidos e a opção de retirada no local. 
 ## 3. Descrição das Partes Interessadas:
 
 •Equipe de Desenvolvimento: Responsável por projetar, desenvolver e implementar a aplicação web.
