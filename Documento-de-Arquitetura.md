@@ -21,11 +21,13 @@ UC02 - Fazer Pedido: O cliente poderá selecionar os itens do cardápio e fazer 
 UC03 - Local de entrega: O cliente poderá adicionar o local onde deseja receber o seu pedido.
 UC04 - Gerenciar Pedidos: O atendente poderá gerenciar os pedidos recebidos.
 UC05 - Receber Notificações: O atendente receberá notificações sobre novos pedidos realizados pelos clientes.
+## 3.Visão Logica
 
-### 3. Finalidade:
+
+### 4. Finalidade:
 Este documento tem como objetivo apresentar uma análise da situação atual da Pizzaria Delícia em relação ao gerenciamento de pedidos. A Pizzaria Delícia tem enfrentado desafios na gestão eficiente dos pedidos recebidos, levando a atrasos nas entregas e insatisfação dos clientes. Nesse sentido, este documento pretende explorar soluções possíveis para melhorar o gerenciamento de pedidos, com o objetivo de aprimorar a qualidade do serviço prestado pela pizzaria e aumentar a satisfação dos clientes.
 
-### 4. Escopo:
+### 5. Escopo:
 Este documento tem como finalidade registrar as visões de casos de uso e a lógica do projeto da Pizzaria Delícia, proporcionando uma visão clara das funcionalidades e interações que serão desenvolvidas na aplicação web.
 
 
