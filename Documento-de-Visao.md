@@ -54,7 +54,7 @@ Os principais objetivos do sistema de delivery incluem:
 
 ### Requisitos Técnicos
 
-• Tecnologias Específicas: O sistema será desenvolvido usando tecnologias específicas, como --------.
+• Tecnologias Específicas: O sistema será desenvolvido usando tecnologias específicas, como Python(django), Html, Java Script e CSS.
 
 • Compatibilidade de Dispositivos: O sistema será compatível com dispositivos móveis, tablets e computadores, garantindo uma experiência de usuário consistente.
 
