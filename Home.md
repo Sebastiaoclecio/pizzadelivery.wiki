@@ -14,29 +14,22 @@ O escopo do projeto inclui o desenvolvimento de uma aplicação web que permitir
 | Proprietários da Pizzaria | Interessados em melhorar a eficiência do serviço de delivery e aumentar a satisfação dos clientes. | Melhorar a eficiência do serviço de delivery e aumentar a satisfação dos clientes. |
 | Clientes                 | Pessoas que desejam fazer pedidos de pizzas com facilidade.                      | Fazer pedidos de pizzas com facilidade.                                   |
 
-## 4.Principais Necessidades da Parte Interessada:
+### 3.Principais Necessidades da Parte Interessada:
 
-• Facilitar o processo de pedido de pizzas.
+| Necessidade                                             | Prioridade | Interesses                                                               | Solução Atual                                                                   | Solução Proposta                                                                                                       |
+|---------------------------------------------------------|------------|--------------------------------------------------------------------------|---------------------------------------------------------------------------------|-----------------------------|
+| Facilitar o processo de pedido de pizzas                 | Média          |Eficiência operacional, controle de pedidos, satisfação do cliente.    |Desenvolver uma aplicação/web mais intuitiva e eficiente para a realização de pedidos, garantindo eficiência operacional, controle adequado de pedidos e maior satisfação do cliente.     | Facilitar o processo de pedido de pizzas através de uma aplicação/web mais intuitiva e eficiente.                        |
+| Oferecer uma visualização clara da aplicação   | Alta      | Experiência do usuário, facilidade de navegação, promoção dos produtos.                                                                      | Desenvolver uma visualização do cardápio da pizzaria na aplicação/web para melhorar a experiência do usuário, facilitar a navegação e promover os produtos de maneira eficaz.                                                                               | Desenvolver uma visualização do cardápio da pizzaria na aplicação/web.                                  |
+| Permitir que os clientes adicionem o local de entrega       | Média         | Conveniência para o cliente, precisão na entrega.                                                                       | Implementar uma funcionalidade simples na aplicação/web para que os clientes possam adicionar o local de entrega com facilidade, garantindo conveniência e precisão nas entregas.             | Permitir que os clientes adicionem o local de entrega de forma simples. 
+| Permitir que os clientes façam pedidos online            | Média         | Conveniência para o cliente, aumento de vendas, modernização do processo de pedidos.                                                                        | Aprimorar o processo de pedidos online, tornando-o mais acessível e intuitivo para os clientes, promovendo a conveniência e modernizando o processo de pedidos.                                                                               | Facilitar o processo de pedidos permitindo que os clientes façam pedidos online.                                            |
+| Oferecer a visualização do perfil de usuário             | Média          | Personalização, controle para o cliente sobre seus dados, facilidade na gestão de informações pessoais.                                                                        | Criar um recurso que permita aos clientes visualizar e alterar seus dados por meio de um perfil de usuário na aplicação/web, proporcionando maior personalização e controle sobre as informações pessoais.                                                                               | Permitir que os clientes visualizem e alterem seus dados através de um perfil de usuário na aplicação/web.                |
+| Oferecer diversas formas de pagamento                   |  Alta        | Conveniência para o cliente, aumento das opções de compra, competitividade.                                                                        | Implementar diversas formas de pagamento na aplicação/web para aumentar as opções de compra, proporcionando maior conveniência e tornando a pizzaria mais competitiva.                                                                               | Implementar diversas formas de pagamento para maior conveniência dos clientes.                                           |
+| Permitir que os clientes fiquem por dentro das promoções | Alta          |  Aumento nas vendas, comunicação eficaz das promoções.                                                                        | Manter os clientes informados sobre promoções por meio da aplicação/web, garantindo um canal eficaz de comunicação que aumentará as vendas e a satisfação do cliente.                                                                               | Manter os clientes informados sobre promoções através da aplicação/web.                                                   |
+| Oferecer ao cliente a opção de ver o histórico de pedidos | Média         | Controle para o cliente, possibilidade de repetir pedidos anteriores, personalização.                                                                        | Permitir que os clientes acessem e visualizem facilmente o histórico de seus pedidos na aplicação/web, proporcionando controle, possibilidade de repetição de pedidos anteriores e personalização.                                                                               | Permitir que os clientes acessem e visualizem o histórico de seus pedidos na aplicação/web.                                |
+| Oferecer ao cliente a opção de retirada no local         | Baixo          | Conveniência para o cliente local, possibilidade de economizar em custos de entrega, flexibilidade.                                                                       | Incluir a opção de retirada no local como parte das opções de entrega na aplicação/web, proporcionando conveniência para os clientes locais, economia de custos de entrega e flexibilidade nas escolhas de entrega.                                                                               | Permitir que os clientes escolham a opção de retirada no local como parte das opções de entrega.                           |
 
-• Oferecer uma visualização clara e atrativa do cardápio da pizzaria.
 
-• Permitir aos clientes adicionar o local de entrega de forma simples e conveniente.
-
-• Permitir que os clientes tenham acesso a ofertas e promoções.
-
-• Permitir que os clientes façam pedidos online.
-
-• Oferecer a visualização do seu perfil de usuário permitindo que o cliente altere seus dados.
-
-• Oferecer diversas formas de pagamento.
-
-• Permitir que os clientes fiquem por dentro das promoções.
-
-• Oferecer ao cliente ao usuário a opção de ver o seu histórico de pedidos.
-
-• Oferecer ao cliente a opção de retirada no local. 
-
-## 5. Visão Geral do Produto:
+## 4. Visão Geral do Produto:
 A aplicação web permitirá aos clientes navegar pelo cardápio da pizzaria,adicionar itens ao carrinho, realizar pedidos e adicionar o local de entrega, conferir seu historico de pedidos  e ficar por dentro das ofertas e promoções.
 
 
