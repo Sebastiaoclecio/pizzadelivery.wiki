@@ -19,8 +19,7 @@ Este documento tem como finalidade registrar as visões de casos de uso e a lóg
 
 ### 2.1 Descrições de casos de uso
 
-Casos de Uso           
-Descrição
+
 | Caso de Uso            | Descrição                                                                               |
 |------------------------|-----------------------------------------------------------------------------------------|
 | UC01 - Consultar Cardápio | O cliente visualiza o cardápio com os itens disponíveis para compra.                   |
