@@ -8,23 +8,27 @@ Este documento tem como finalidade registrar as visões de casos de uso e a lóg
 
 ### 2. Atores de Casos de Uso
 
-- Cliente: O cliente poderá consultar o cardápio e fazer o seu pedido.
-- Atendente: O atendente poderá gerenciar os pedidos, alterar o status do pedido e receber notificações sobre novos pedidos.
-- Dono: O dono poderá acessar os relatórios dos pedidos.
+| Usuário    | Funcionalidades                                      |
+|------------|-------------------------------------------------------|
+| Cliente    | Consultar o cardápio                               |
+|       Cliente     |  Fazer pedidos                                       |
+| Atendente  |  Gerenciar pedidos                                   |
+|  Atendente          |  Receber notificações sobre novos pedidos            |
+| Dono       |  Acessar relatórios dos pedidos                      |
+
 
 ### 2.1 Descrições de casos de uso
 
 Casos de Uso           
 Descrição
-UC01 - Consultar Cardápio: O cliente poderá visualizar o cardápio com os itens disponíveis para compra.
+| Caso de Uso            | Descrição                                                                               |
+|------------------------|-----------------------------------------------------------------------------------------|
+| UC01 - Consultar Cardápio | O cliente visualiza o cardápio com os itens disponíveis para compra.                   |
+| UC02 - Fazer Pedido      | O cliente seleciona os itens do cardápio e faz seu pedido.                               |
+| UC03 - Local de entrega  | O cliente adiciona o local onde deseja receber o seu pedido.                              |
+| UC04 - Gerenciar Pedidos | O atendente gerencia os pedidos recebidos, incluindo alterar o status dos pedidos.        |
+| UC05 - Receber Notificações | O atendente recebe notificações sobre novos pedidos realizados pelos clientes.        |
 
-UC02 - Fazer Pedido: O cliente poderá selecionar os itens do cardápio e fazer seu pedido.
-
-UC03 - Local de entrega: O cliente poderá adicionar o local onde deseja receber o seu pedido.
-
-UC04 - Gerenciar Pedidos: O atendente poderá gerenciar os pedidos recebidos.
-
-UC05 - Receber Notificações: O atendente receberá notificações sobre novos pedidos realizados pelos clientes.
 ## 3.Visão dos casos de Uso
 ![Diagramade casos deuso](https://github.com/Sebastiaoclecio/pizzadelivery/assets/131199431/815a6893-f2c6-45f0-974d-9a6cee50280c)
 ## 4.Visão Logica
