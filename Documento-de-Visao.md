@@ -81,5 +81,5 @@ Um orçamento detalhado será elaborado com base nos recursos e no escopo do pro
 10. **Questões Jurídicas/Conformidade:** Não atendimento a regulamentações ou problemas legais.
 ## 8. Aprovação
 Este escopo do projeto será revisado e aprovado pelos principais interessados antes do início do desenvolvimento.
-.
+
 
