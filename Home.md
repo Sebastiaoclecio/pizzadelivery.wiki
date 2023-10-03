@@ -7,12 +7,12 @@ Este projeto tem como objetivo desenvolver uma aplicação web para melhorar o p
 ## 2. Escopo:
 O escopo do projeto inclui o desenvolvimento de uma aplicação web que permitirá aos clientes visualizar o cardápio da pizzaria, fazer pedidos online,ver os dados do seu perfil, realizar o pagamento, ficar por dentro das promoções,ter acesso ao seu histórico de pedidos e a opção de retirada no local. 
 ## 3. Descrição das Partes Interessadas:
-
-•Equipe de Desenvolvimento: Responsável por projetar, desenvolver e implementar a aplicação web.
-
-•Proprietários da Pizzaria: Interessados em melhorar a eficiência do serviço de delivery e aumentar a satisfação dos clientes.
-
-•Clientes: Pessoas que desejam fazer pedidos de pizzas com facilidade.
+### 3.1 Resumo da parte interessada
+| Nome                     | Descrição                                                                         | Responsabilidade                                                          |
+|--------------------------|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| Equipe de Desenvolvimento | Responsável por projetar, desenvolver e implementar a aplicação web.             | Projetar, desenvolver e implementar a aplicação web.                       |
+| Proprietários da Pizzaria | Interessados em melhorar a eficiência do serviço de delivery e aumentar a satisfação dos clientes. | Melhorar a eficiência do serviço de delivery e aumentar a satisfação dos clientes. |
+| Clientes                 | Pessoas que desejam fazer pedidos de pizzas com facilidade.                      | Fazer pedidos de pizzas com facilidade.                                   |
 
 ## 4.Principais Necessidades da Parte Interessada:
 
