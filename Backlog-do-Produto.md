@@ -13,7 +13,7 @@ US07 | Eu como secretário desejo poder visualizar os boletins dos alunos para v
 US08 | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos. | 0
 US09 | Eu como professor desejo visualizar as notas dos alunos dos quais leciono. | 0
 
-### Planejamento da Release
+### Planejamento das Releases
 
 | Identificador | Release |
 | ------------- | ------------- |
