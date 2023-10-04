@@ -1,4 +1,6 @@
-# Historias de Usuarios
+# Histórias de Usuarios
+
+
 Identificador | História | Pontuação
 -- | -- | --
 US01 | Eu como diretor desejo manter turmas para organizar os alunos devidamente em suas turmas. | 0
@@ -11,14 +13,17 @@ US07 | Eu como secretário desejo poder visualizar os boletins dos alunos para v
 US08 | Eu como secretário desejo registrar nota à alunos para ter controle das notas dos mesmos. | 0
 US09 | Eu como professor desejo visualizar as notas dos alunos dos quais leciono. | 0
 
+### Planejamento da Release
 
-## [Planejamento da Release]
+| Identificador | Release |
+| ------------- | ------------- |
+| US01  | Manter turmas  |
+| US02 | Manter disciplinas  |
+| US03  | Manter Alunos  |
+| US04   |Manter os professoresl  |
+| US05   | Visualizar o meu boletim  |
 
-
-US01 - Manter turmas
-US02 - Manter disciplinas
-US03 - Manter Alunos
-US04 - Manter os professores
-US05 - Visualizar o meu boletim
+### Valor Agregado
 O usuário diretor/secretário conseguirá realizar ações básicas(cadastrar, deletar, editar e consultar) nos módulos de turmas, disciplinas, alunos e professores.
-O usuário aluno conseguirá visualizar seu boletim. 
+
+O usuário aluno conseguirá visualizar seu boletim.
