@@ -20,9 +20,9 @@
 | ED01 | Eu, como entregador, desejo visualizar a rota mais eficiente para realizar as entregas. | 
 | ED02 | Eu, como entregador, desejo receber notificações sobre novos pedidos atribuídos a mim. | 
 
-**Planejamento das Histórias**
+**Planejamento das Release**
 
-| Identificador | Histórias |
+| Identificador | Release |
 | --- | --- |
 | UD01 | Visualizar Cardápio |
 | UD02 | Adicionar Itens ao Carrinho |
