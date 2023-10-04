@@ -1,4 +1,4 @@
-**Histórias de Usuários**
+
 
 **Histórias de Usuários**
 
@@ -20,7 +20,7 @@
 | ED01 | Eu, como entregador, desejo visualizar a rota mais eficiente para realizar as entregas. | 
 | ED02 | Eu, como entregador, desejo receber notificações sobre novos pedidos atribuídos a mim. | 
 
-**Planejamento das Releases**
+**Planejamento das Histórias**
 
 | Identificador | Histórias |
 | --- | --- |
