@@ -29,7 +29,9 @@ Este documento tem como finalidade registrar as visões de casos de uso e a lóg
 | UC05 - Receber Notificações | O atendente recebe notificações sobre novos pedidos realizados pelos clientes.        |
 
 ## 3.Visão dos casos de Uso
-![Diagramade casos deuso](https://github.com/Sebastiaoclecio/pizzadelivery/assets/131199431/815a6893-f2c6-45f0-974d-9a6cee50280c)
+![github drawio](https://github.com/Sebastiaoclecio/pizzadelivery/assets/131199431/b3209338-ccc6-4f77-a6f9-4beb327c66a6)
+
+
 ## 4.Visão Logica
 
 ![Delivery drawio](https://github.com/Sebastiaoclecio/pizzadelivery/assets/131199431/ecbc2a99-a071-438e-bc79-1ffeeed8b6ae)
