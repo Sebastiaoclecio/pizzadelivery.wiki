@@ -19,7 +19,7 @@ O escopo do projeto inclui o desenvolvimento de uma aplicação web que permitir
 | Necessidade                                             | Prioridade | Interesses                                                               | Solução Atual                                                                   | Solução Proposta                                                                                                       |
 |---------------------------------------------------------|------------|--------------------------------------------------------------------------|---------------------------------------------------------------------------------|-----------------------------|
 | Facilitar o processo de pedido de pizzas                 | Média          |Eficiência operacional, controle de pedidos, satisfação do cliente.    |Desenvolver uma
-### 3.2 Principais Necessidades da Parte Interessada:
+
 
 ### 3.2 Principais Necessidades da Parte Interessada:
 
