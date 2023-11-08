@@ -1,6 +1,6 @@
 # Planejamento Semanal
 
-## Semana 1 (Identificadores: UD01, UD02, UD03)
+## -Semana 1 (Identificadores: UD01, UD02, UD03)
 
 - **Objetivos:**
   - Implementar a visualização do cardápio (UD01).
@@ -12,7 +12,7 @@
   - Implementar a funcionalidade de adicionar itens ao carrinho.
   - Criar a interface para visualização do carrinho.
 
-## Semana 2 (Identificadores: UD04, UD05, UD06)
+## -Semana 2 (Identificadores: UD04, UD05, UD06)
 
 - **Objetivos:**
   - Integrar o pagamento online (UD04).
@@ -24,7 +24,7 @@
   - Desenvolver a funcionalidade de rastreamento de pedidos.
   - Criar a interface para avaliação e comentários.
 
-## Semana 3 (Identificadores: UD07, UD08, UD09)
+## -Semana 3 (Identificadores: UD07, UD08, UD09)
 
 - **Objetivos:**
   - Permitir acesso ao histórico de pedidos (UD07).
@@ -36,7 +36,7 @@
   - Implementar o sistema de notificações para ofertas e promoções.
   - Criar opções de personalização de perfil.
 
-## Semana 4 (Identificadores: GD01, GD02, GD03)
+## -Semana 4 (Identificadores: GD01, GD02, GD03)
 
 - **Objetivos:**
   - Desenvolver gerenciamento do cardápio (GD01).
@@ -48,7 +48,7 @@
   - Integrar sistema de relatórios de vendas.
   - Desenvolver painel de monitoramento de pedidos em tempo real.
 
-## Semana 5 (Identificadores: GD04, ED01, ED02)
+## -Semana 5 (Identificadores: GD04, ED01, ED02)
 
 - **Objetivos:**
   - Implementar notificações sobre novos pedidos para gerentes (GD04).
