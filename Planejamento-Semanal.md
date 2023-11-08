@@ -1,8 +1,4 @@
-Parece que você tem um projeto bem estruturado em mãos! Vamos criar uma página de acompanhamento do projeto com base no texto fornecido:
-
----
-
-# Backlog do Produto - Planejamento Semanal
+# Planejamento Semanal
 
 ## Semana 1 (Identificadores: UD01, UD02, UD03)
 
@@ -64,10 +60,3 @@ Parece que você tem um projeto bem estruturado em mãos! Vamos criar uma págin
   - Desenvolver funcionalidade de visualização de rota eficiente.
   - Integrar notificações de novos pedidos para entregadores.
 
-## Valor Agregado
-
-Os clientes poderão realizar ações essenciais, como navegar pelo cardápio, criar pedidos, realizar pagamentos online, rastrear pedidos, avaliar produtos, acessar histórico de pedidos, receber informações sobre ofertas e promoções, e personalizar seus perfis.
-
----
-
-Como está parecendo até agora? Posso adicionar mais detalhes ou ajustar conforme necessário!
