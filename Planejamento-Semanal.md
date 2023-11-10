@@ -11,6 +11,7 @@
   - Desenvolver a interface de navegação do cardápio.
   - Implementar a funcionalidade de adicionar itens ao carrinho.
   - Criar a interface para visualização do carrinho.
+  - Criar um sistema de de autenticação para permitir que os usuários criem uma conta.
 
 ## 1.3 Semana 2 (Identificadores: UD04, UD05, UD06)
 
