@@ -8,10 +8,10 @@
   - Habilitar a visualização do carrinho (UD03).
 
 - **Tarefas:**
-  - Desenvolver a interface de navegação do cardápio.
-  - Implementar a funcionalidade de adicionar itens ao carrinho.
-  - Criar a interface para visualização do carrinho.
-  - Criar um sistema de de autenticação para permitir que os usuários criem uma conta.
+  - Desenvolver a interface de navegação do cardápio. *(concluído)*
+  - Implementar a funcionalidade de adicionar itens ao carrinho. *(concluído)*
+  - Criar a interface para visualização do carrinho. *(concluído)*
+  - Criar um sistema de de autenticação para permitir que os usuários criem uma conta. *(concluído)*
 
 ## 1.3 Semana 2 (Identificadores: UD04, UD05, UD06)
 
@@ -35,7 +35,7 @@
 - **Tarefas:**
   - Desenvolver a funcionalidade de histórico de pedidos.
   - Implementar o sistema de notificações para ofertas e promoções.
-  - Criar opções de personalização de perfil.
+  - Criar opções de personalização de perfil. 
 
 ## 1.5 Semana 4 (Identificadores: GD01, GD02, GD03)
 
