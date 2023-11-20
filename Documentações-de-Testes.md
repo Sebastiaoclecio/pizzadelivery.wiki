@@ -16,7 +16,7 @@ Verificar se o usuário consegue visualizar os pedidos enviados para o carrinho.
 
 ##  TESTE 3- BANCO DE DADOS:
       
-Verificar se o adm poderŕ visualizar os usuários cadastrados.
+Verificar se o adm podE visualizar os usuários cadastrados.
 
 Verificar se o adm pode remover um usuário cadastrado.
        
